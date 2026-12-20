@@ -38,11 +38,11 @@ Contact for privacy matters: mobique.studio@gmail.com.</p>
 <p>Because descriptions and notes are free-text fields, they may contain any information you type into them. It remains only on your device.</p>
 
 <h2>4. Internet connection – NBP exchange rates</h2>
-<p>To convert currencies, the App downloads public rates from the API of the National Bank of Poland (api.nbp.pl). Requests contain only the currency code and the date; <strong>they do not contain any of your financial data or personal data</strong>. Like any internet service, the NBP server technically sees the IP address of the device the request comes from – the rules for processing it are set by NBP (nbp.pl). Downloaded rates may be cached locally; without internet access the App uses cached or fallback rates.</p>
+<p>To convert currencies, the App downloads the public exchange-rate table (Table A) from the API of the National Bank of Poland (api.nbp.pl). The request does not contain any of your financial data or personal data. Like any internet service, the NBP server technically sees the IP address of the device the request comes from – the rules for processing it are set by NBP (nbp.pl). Downloaded rates are cached locally on your device; without internet access the App uses the rates from the last successful download, or, if it has never downloaded them, approximate rates built into the App. The rates are indicative only and may differ from those applied by banks and currency exchange offices.</p>
 
 <h2>5. Export, import and file sharing</h2>
 <ul>
-<li><strong>Export</strong> (CSV, Excel) creates a file with your data only at your request. You can save it on your device or share it using the system share dialog (for example a cloud drive, email or a messenger).</li>
+<li><strong>Export</strong> (CSV, Excel, backup) creates a file with your data only at your request. You can save it on your device or share it using the system share dialog (for example a cloud drive, email or a messenger).</li>
 <li>Once you pass a file to another app or service, the data is subject to the privacy rules of that app or service – the Publisher has no influence over this and does not receive a copy of the file.</li>
 <li><strong>Import</strong> reads only the file that you choose yourself in the system file picker. The App does not browse other files on your device.</li>
 </ul>
@@ -57,8 +57,14 @@ Contact for privacy matters: mobique.studio@gmail.com.</p>
 <li>The App does not use the camera, microphone, location or contacts.</li>
 </ul>
 
-<h2>7a. No advertising or third-party services</h2>
-<p>As of the effective date of this policy, the App contains no advertising, analytics libraries or third-party error-reporting services that would collect data about the user. If this changes, the policy will be updated before any such change is introduced.</p>
+<h2>7a. Advertising and third-party services</h2>
+<p>As of the effective date of this policy, the App contains no advertising, analytics libraries or third-party error-reporting services that would collect data about the user. The exception is an optional, one-time prompt asking you to rate the App, displayed by a Google Play service (Google Play In-App Review) – only in versions installed from Google Play. The App does not pass any of your financial data to the Publisher or to Google in this process; you give a rating voluntarily in Google Play and it is subject to Google’s privacy rules. If we add other third-party services in the future, this policy will be updated before such a change is introduced.</p>
+
+<h2>7b. App lock with a PIN</h2>
+<p>You can optionally turn on an App lock with a PIN (4 digits). The PIN is not stored in plain form – only its salted hash is stored, on your device. The Publisher has no access to it and cannot recover it. The App does not use biometrics (fingerprint or face recognition). The number of failed attempts and the lockout time after exceeding them are stored locally.</p>
+
+<h2>7c. Error reports</h2>
+<p>The error-report feature opens a ready-made message to the Publisher in your email app, containing the App version and your device’s operating system. You see its content before sending and you decide whether to send it.</p>
 
 <h2>8. How long data is kept and how to delete it</h2>
 <p>Data remains on your device until you delete it. You can do this at any time:</p>
@@ -74,7 +80,7 @@ Contact for privacy matters: mobique.studio@gmail.com.</p>
 <p>The App is not directed at children under 16 years of age, and the Publisher does not knowingly collect any data from children.</p>
 
 <h2>11. Security</h2>
-<p>Data is stored in your device’s storage, in an area intended for the App and protected by the operating system. The App does not apply additional encryption to its database, so we recommend protecting your device with a screen lock and being careful when sharing export files, which contain data in plain form.</p>
+<p>Data is stored in your device’s storage, in an area intended for the App and protected by the operating system. The App does not apply additional encryption to its database. The PIN lock protects access to the App, but it does not encrypt data or export files, and it does not hide the summary shown in the home-screen widget. We recommend protecting your device with a screen lock and being careful when sharing export files, which contain data in plain form.</p>
 
 <h2>12. Changes to this policy</h2>
 <p>We may update this policy, for example when adding new features. The current version is always available at https://przemo98156.github.io/Sumara-Budget-Cash-Flow/privacy-policy.html, and the date of the last change is shown at the top of the document.</p>
