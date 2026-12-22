@@ -23,7 +23,7 @@ Contact for privacy matters: mobique.studio@gmail.com.</p>
 <li>Your financial data (accounts, transactions, categories, goals, descriptions and notes) is stored <strong>only on your device</strong>.</li>
 <li>The Publisher <strong>has no access to it</strong>, does not send it to any server and does not require you to create an account.</li>
 <li>The App contains no advertising, analytics tools or tracking mechanisms.</li>
-<li>The only internet connection is used to download public exchange rates from the API of the National Bank of Poland (NBP).</li>
+<li>The only internet connection made by the App is used to download public exchange rates from the API of the National Bank of Poland (NBP).</li>
 </ul>
 
 <h2>3. What data the App processes</h2>
@@ -53,12 +53,13 @@ Contact for privacy matters: mobique.studio@gmail.com.</p>
 <h2>7. Permissions</h2>
 <ul>
 <li><strong>Internet access</strong> – solely to download NBP exchange rates.</li>
-<li>File access is handled through the system file picker / file save dialog, without broad storage permissions.</li>
+<li>File access is handled through the system file picker / file save dialog. The App does not request access to device storage.</li>
+<li>Viewing network connections and preventing the device from sleeping – permissions added by the Android background-task component (AndroidX WorkManager) and used to refresh the widget. They are not used to transmit data.</li>
 <li>The App does not use the camera, microphone, location or contacts.</li>
 </ul>
 
 <h2>7a. Advertising and third-party services</h2>
-<p>As of the effective date of this policy, the App contains no advertising, analytics libraries or third-party error-reporting services that would collect data about the user. The exception is an optional, one-time prompt asking you to rate the App, displayed by a Google Play service (Google Play In-App Review) – only in versions installed from Google Play. The App does not pass any of your financial data to the Publisher or to Google in this process; you give a rating voluntarily in Google Play and it is subject to Google’s privacy rules. If we add other third-party services in the future, this policy will be updated before such a change is introduced.</p>
+<p>As of the effective date of this policy, the App contains no advertising, analytics libraries or third-party error-reporting services that would collect data about the user. The exception is an optional prompt asking you to rate the App, displayed by a Google Play service (Google Play In-App Review) – only in versions installed from Google Play. The App does not pass any of your financial data to the Publisher or to Google in this process; you give a rating voluntarily in Google Play and it is subject to Google’s privacy rules. If we add other third-party services in the future, this policy will be updated before such a change is introduced.</p>
 
 <h2>7b. App lock with a PIN</h2>
 <p>You can optionally turn on an App lock with a PIN (4 digits). The PIN is not stored in plain form – only its salted hash is stored, on your device. The Publisher has no access to it and cannot recover it. The App does not use biometrics (fingerprint or face recognition). The number of failed attempts and the lockout time after exceeding them are stored locally.</p>
