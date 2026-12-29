@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad – Sumara – Budget & Cash Flow</title><style>
+:root{color-scheme:light dark}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.65;max-width:760px;margin:0 auto;padding:32px 20px 64px;color:#1e293b;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e2e8f0;background:#0f172a}a{color:#93c5fd}mark{background:#854d0e;color:#fef3c7}}
+h1{font-size:1.9rem;margin-bottom:4px}h2{font-size:1.2rem;margin-top:2rem}
+.meta{color:#64748b;font-size:.9rem;margin-bottom:2rem}
+mark{background:#fef08a;padding:0 3px;border-radius:3px}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+</style></head><body>
+
+<p style="font-size:.9rem"><a href="polityka-prywatnosci.html">Polski</a> · <a href="privacy-policy.html">English</a> · <strong>Español</strong> · <a href="terminos-de-uso.html">Términos de uso</a></p>
+<h1>Política de privacidad</h1>
+<p class="meta">Aplicación móvil «Sumara – Budget & Cash Flow» · Última actualización: 20 de diciembre de 2026</p>
+
+<h2>1. Quién es responsable de la aplicación</h2>
+<p>El editor de la aplicación «Sumara – Budget & Cash Flow» (la «Aplicación») es Przemysław Nowotniak (el «Editor»).
+Contacto para cuestiones de privacidad: mobique.studio@gmail.com.</p>
+
+<h2>2. Lo más importante en pocas palabras</h2>
+<ul>
+<li>Tus datos financieros (cuentas, transacciones, categorías, objetivos, descripciones y notas) se guardan <strong>únicamente en tu dispositivo</strong>.</li>
+<li>El Editor <strong>no tiene acceso a ellos</strong>, no los envía a ningún servidor y no te exige crear una cuenta de usuario.</li>
+<li>La Aplicación no contiene publicidad, herramientas de análisis ni mecanismos de seguimiento.</li>
+<li>La única conexión a internet que realiza la Aplicación sirve para descargar los tipos de cambio públicos de la API del Banco Nacional de Polonia (NBP).</li>
+</ul>
+
+<h2>3. Qué datos trata la Aplicación</h2>
+<p>La Aplicación guarda localmente, en el almacenamiento de tu dispositivo, los datos que tú introduces o importas desde un archivo:</p>
+<ul>
+<li>nombres de las cuentas, sus monedas y saldos;</li>
+<li>transacciones (importe, fecha, tipo, categoría, descripción, nota);</li>
+<li>categorías y límites mensuales (metas), así como objetivos de ahorro;</li>
+<li>ajustes de la Aplicación (moneda principal, idioma, tema y constancia de que ya se ha mostrado la guía del primer inicio).</li>
+</ul>
+<p>La Aplicación <strong>no recopila</strong>, entre otros datos: tu nombre y apellidos, dirección de correo electrónico, número de teléfono, ubicación, contactos, fotos, identificador de publicidad ni datos de otras aplicaciones. Tampoco requiere números de cuentas bancarias ni de tarjetas de pago: los nombres de las cuentas son etiquetas que eliges libremente y la Aplicación no se conecta con ningún banco.</p>
+<p>Como las descripciones y las notas son campos de texto libre, pueden contener cualquier información que escribas en ellos. Esa información permanece únicamente en tu dispositivo.</p>
+
+<h2>4. Conexión a internet: tipos de cambio del NBP</h2>
+<p>Para convertir monedas, la Aplicación descarga la tabla pública de tipos de cambio (tabla A) de la API del Banco Nacional de Polonia (api.nbp.pl). La solicitud no contiene ninguno de tus datos financieros ni personales. Como en cualquier servicio de internet, el servidor del NBP ve técnicamente la dirección IP del dispositivo desde el que se envía la solicitud; las normas para su tratamiento las establece el NBP (nbp.pl). Los tipos descargados se guardan localmente en tu dispositivo; sin acceso a internet, la Aplicación utiliza los tipos de la última descarga realizada o, si nunca los ha descargado, los tipos aproximados incluidos en la Aplicación. Los tipos son meramente orientativos y pueden diferir de los que aplican los bancos y las casas de cambio.</p>
+
+<h2>5. Exportar, importar y compartir archivos</h2>
+<ul>
+<li>La <strong>exportación</strong> (CSV, Excel, copia de seguridad) crea un archivo con tus datos solo cuando tú lo solicitas. Puedes guardarlo en tu dispositivo o compartirlo mediante el menú de compartir del sistema (por ejemplo, un almacenamiento en la nube, el correo electrónico o una aplicación de mensajería).</li>
+<li>Una vez que entregas el archivo a otra aplicación o servicio, los datos quedan sujetos a las normas de privacidad de esa aplicación o servicio; el Editor no tiene ninguna influencia sobre ello y no recibe copia del archivo.</li>
+<li>La <strong>importación</strong> lee únicamente el archivo que tú eliges en el selector de archivos del sistema. La Aplicación no examina otros archivos de tu dispositivo.</li>
+</ul>
+
+<h2>6. Copias de seguridad del sistema</h2>
+<p>La Aplicación no dispone de una función propia de copia de seguridad en la nube. No obstante, Android e iOS pueden crear copias de los datos de las aplicaciones según la configuración de tu dispositivo y de tu cuenta (por ejemplo, la copia de seguridad de Google o iCloud). Esas copias las gestiona el proveedor del sistema operativo, no el Editor. Puedes desactivarlas en los ajustes de tu dispositivo.</p>
+
+<h2>7. Permisos</h2>
+<ul>
+<li><strong>Acceso a internet</strong>: exclusivamente para descargar los tipos de cambio del NBP.</li>
+<li>El acceso a los archivos se realiza mediante el selector de archivos o el cuadro para guardar archivos del sistema. La Aplicación no solicita acceso al almacenamiento del dispositivo.</li>
+<li>Ver las conexiones de red e impedir que el dispositivo entre en modo de suspensión: permisos que añade el componente de tareas en segundo plano de Android (AndroidX WorkManager) y que se utilizan para actualizar el widget. No se usan para transmitir datos.</li>
+<li>La Aplicación no utiliza la cámara, el micrófono, la ubicación ni los contactos.</li>
+</ul>
+
+<h2>7a. Publicidad y servicios de terceros</h2>
+<p>En la fecha de entrada en vigor de esta política, la Aplicación no contiene publicidad, bibliotecas de análisis ni servicios de terceros para la notificación de errores que recopilen datos sobre el usuario. La excepción es una invitación opcional a valorar la Aplicación, que muestra un servicio de Google Play (Google Play In-App Review) y que aparece únicamente en las versiones instaladas desde Google Play. En ese proceso, la Aplicación no transmite ninguno de tus datos financieros al Editor ni a Google; la valoración la haces de forma voluntaria en Google Play y está sujeta a las normas de privacidad de Google. Si en el futuro añadimos otros servicios de terceros, esta política se actualizará antes de introducir ese cambio.</p>
+
+<h2>7b. Bloqueo de la Aplicación con PIN</h2>
+<p>De forma opcional, puedes activar el bloqueo de la Aplicación con un PIN (4 dígitos). El PIN no se guarda en texto plano: solo se almacena, en tu dispositivo, su hash con sal (<em>salted hash</em>). El Editor no tiene acceso a él y no puede recuperarlo. La Aplicación no utiliza datos biométricos (huella dactilar ni reconocimiento facial). El número de intentos fallidos y el tiempo de bloqueo tras superar el límite se guardan localmente.</p>
+
+<h2>7c. Informes de errores</h2>
+<p>La función para informar de un error abre en tu aplicación de correo un mensaje ya preparado para el Editor, que contiene la versión de la Aplicación y el sistema operativo de tu dispositivo. Ves su contenido antes de enviarlo y tú decides si lo envías.</p>
+
+<h2>8. Cuánto tiempo se conservan los datos y cómo eliminarlos</h2>
+<p>Los datos permanecen en tu dispositivo hasta que los elimines. Puedes hacerlo en cualquier momento:</p>
+<ul>
+<li>en la Aplicación: <em>Ajustes → Datos → Eliminar todos los datos</em> (en inglés: <em>Settings → Data → Delete all data</em>); esta operación no se puede deshacer, así que exporta antes tus datos si quieres conservar una copia;</li>
+<li>desinstalando la Aplicación o borrando sus datos en los ajustes del sistema.</li>
+</ul>
+
+<h2>9. Tus derechos</h2>
+<p>Como el Editor no dispone de tus datos, no puede facilitarlos, rectificarlos ni eliminarlos por ti: tienes el control total desde la propia Aplicación. Si, a pesar de ello, consideras que tus datos personales se tratan de forma ilícita, tienes derecho a presentar una reclamación ante la autoridad de control (en Polonia, el Presidente de la Oficina de Protección de Datos Personales, uodo.gov.pl) o ante la autoridad de tu país de residencia. Para cuestiones de privacidad también puedes escribir a la dirección indicada en el apartado 1.</p>
+
+<h2>10. Menores</h2>
+<p>La Aplicación no está dirigida a menores de 16 años y el Editor no recopila conscientemente ningún dato de menores.</p>
+
+<h2>11. Seguridad</h2>
+<p>Los datos se guardan en el almacenamiento de tu dispositivo, en un área destinada a la Aplicación y protegida por el sistema operativo. La Aplicación no aplica un cifrado adicional a su base de datos. El bloqueo con PIN protege el acceso a la Aplicación, pero no cifra los datos ni los archivos exportados, y tampoco oculta el resumen que se muestra en el widget de la pantalla de inicio. Te recomendamos proteger tu dispositivo con un bloqueo de pantalla y tener cuidado al compartir los archivos exportados, que contienen los datos sin cifrar.</p>
+
+<h2>12. Cambios en esta política</h2>
+<p>Podemos actualizar esta política, por ejemplo, al añadir nuevas funciones. La versión vigente está siempre disponible en https://przemo98156.github.io/Sumara-Budget-Cash-Flow/politica-de-privacidad.html, y la fecha del último cambio figura al principio del documento.</p>
+
+<h2>13. Contacto</h2>
+<p>Correo electrónico: mobique.studio@gmail.com</p>
+
+</body></html>
